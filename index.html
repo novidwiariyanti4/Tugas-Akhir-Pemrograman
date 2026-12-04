@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-LKAP | Lembar Soal Manajemen Syariah</title>
+    <!-- Menghubungkan file HTML dengan file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- HEADER HALAMAN SOAL -->
+        <header>
+            <div class="badge-header">LEMBAR KERJA PESERTA DIDIK</div>
+            <h1>E-LKAP</h1>
+            <p>Electronic Lembar Kerja & Penilaian Otomatis — Manajemen Syariah</p>
+            <!-- Tombol navigasi menuju halaman rekap nilai terpisah -->
+            <a href="rekap.html" class="btn-link-rekap">Lihat Rekapan Hasil Nilai ➔</a>
+        </header>
+
+        <!-- BAGIAN UTAMA: FORM SOAL DAN IDENTITAS -->
+        <main>
+            <form id="form-lkpd">
+                
+                <!-- KARTU IDENTITAS MAHASISWA -->
+                <div class="card-identitas">
+                    <h3>Data Identitas Mahasiswa</h3>
+                    <div class="grid-identitas">
+                        <div class="form-group full-width">
+                            <label for="nama-siswa">Nama Lengkap</label>
+                            <input type="text" id="nama-siswa" placeholder="Masukkan nama lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="nim-siswa">NIM</label>
+                            <input type="text" id="nim-siswa" placeholder="Masukkan NIM" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="kelas-siswa">Kelas</label>
+                            <input type="text" id="kelas-siswa" placeholder="Masukkan kelas" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="jurusan-siswa">Jurusan / Program Studi</label>
+                            <input type="text" id="jurusan-siswa" placeholder="Masukkan program studi" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAFTAR 5 SOAL MANAJEMEN SYARIAH -->
+                <div class="soal-wrapper">
+                    <h3>Soal Evaluasi (5 Soal — Bobot 20 Poin / Soal)</h3>
+
+                    <!-- Soal 1 -->
+                    <div class="kotak-soal">
+                        <p><strong>1. Prinsip dasar ekonomi Islam melarang adanya riba, maysir, dan gharar. Apakah yang dimaksud dengan gharar?</strong></p>
+                        <label><input type="radio" name="soal1" value="A" required> A. Tambahan pengembalian pokok pinjaman (bunga)</label>
+                        <label><input type="radio" name="soal1" value="B"> B. Ketidakpastian atau ketidakjelasan dalam suatu akad transaksi</label>
+                        <label><input type="radio" name="soal1" value="C"> C. Perjudian atau spekulasi murni</label>
+                        <label><input type="radio" name="soal1" value="D"> D. Penimbunan barang kebutuhan pokok</label>
+                    </div>
+
+                    <!-- Soal 2 -->
+                    <div class="kotak-soal">
+                        <p><strong>2. Perhatikan ilustrasi skema pembiayaan di bawah ini. Akad kerja sama apakah yang sedang diterapkan?</strong></p>
+                        <div class="ilustrasi-diagram">
+                            [ Shahibul Mal (Pemilik Modal 100%) ] ➔ Menyerahkan Dana ➔ [ Mudharib (Pengelola Usaha) ]<br>
+                            <small>* Keuntungan dibagi sesuai nisbah, kerugian finansial ditanggung pemilik modal.</small>
+                        </div>
+                        <label><input type="radio" name="soal2" value="A" required> A. Musyarakah</label>
+                        <label><input type="radio" name="soal2" value="B"> B. Mudharabah</label>
+                        <label><input type="radio" name="soal2" value="C"> C. Murabahah</label>
+                        <label><input type="radio" name="soal2" value="D"> D. Ijarah</label>
+                    </div>
+
+                    <!-- Soal 3 -->
+                    <div class="kotak-soal">
+                        <p><strong>3. Dalam perbankan syariah, akad jual beli dengan menyatakan harga perolehan ditambah keuntungan (margin) yang disepakati disebut...</strong></p>
+                        <label><input type="radio" name="soal3" value="A" required> A. Murabahah</label>
+                        <label><input type="radio" name="soal3" value="B"> B. Salam</label>
+                        <label><input type="radio" name="soal3" value="C"> C. Istishna'</label>
+                        <label><input type="radio" name="soal3" value="D"> D. Wadiah</label>
+                    </div>
+
+                    <!-- Soal 4 -->
+                    <div class="kotak-soal">
+                        <p><strong>4. Lembaga independen yang bertugas mengeluarkan fatwa terkait produk dan operasional lembaga keuangan syariah di Indonesia adalah...</strong></p>
+                        <label><input type="radio" name="soal4" value="A" required> A. OJK (Otoritas Jasa Keuangan)</label>
+                        <label><input type="radio" name="soal4" value="B"> B. BI (Bank Indonesia)</label>
+                        <label><input type="radio" name="soal4" value="C"> C. DSN-MUI (Dewan Syariah Nasional - Majelis Ulama Indonesia)</label>
+                        <label><input type="radio" name="soal4" value="D"> D. LPS (Lembaga Penjamin Simpanan)</label>
+                    </div>
+
+                    <!-- Soal 5 -->
+                    <div class="kotak-soal">
+                        <p><strong>5. Dalam manajemen keuangan syariah, sumber pendanaan yang bersumber dari dana sosial keagamaan non-komersial meliputi...</strong></p>
+                        <label><input type="radio" name="soal5" value="A" required> A. Deposito Mudharabah dan Tabungan</label>
+                        <label><input type="radio" name="soal5" value="B"> B. Zakat, Infak, Sedekah, dan Wakaf (ZISWAF)</label>
+                        <label><input type="radio" name="soal5" value="C"> C. Obligasi Syariah (Sukuk)</label>
+                        <label><input type="radio" name="soal5" value="D"> D. Laba ditahan perusahaan</label>
+                    </div>
+                </div>
+
+                <!-- Tombol Kirim Jawaban -->
+                <button type="submit" class="btn-submit">Kirim Jawaban</button>
+            </form>
+        </main>
+    </div>
+
+    <!-- SCRIPT JAVASCRIPT: Logika penilaian otomatis -->
+    <script>
+        // Objek berisi kunci jawaban benar untuk 5 soal
+        const kunciJawaban = {
+            soal1: "B",
+            soal2: "B",
+            soal3: "A",
+            soal4: "C",
+            soal5: "B"
+        };
+
+        // Event listener saat form dikirim
+        document.getElementById("form-lkpd").addEventListener("submit", function(event) {
+            event.preventDefault(); // Mencegah halaman me-refresh ulang secara default
+
+            // Mengambil teks dari input identitas mahasiswa
+            const nama = document.getElementById("nama-siswa").value.trim();
+            const nim = document.getElementById("nim-siswa").value.trim();
+            const kelas = document.getElementById("kelas-siswa").value.trim();
+            const jurusan = document.getElementById("jurusan-siswa").value.trim();
+
+            // Mengambil jawaban pilihan ganda mahasiswa
+            const jawabanSiswa = {
+                soal1: document.querySelector('input[name="soal1"]:checked').value,
+                soal2: document.querySelector('input[name="soal2"]:checked').value,
+                soal3: document.querySelector('input[name="soal3"]:checked').value,
+                soal4: document.querySelector('input[name="soal4"]:checked').value,
+                soal5: document.querySelector('input[name="soal5"]:checked').value
+            };
+
+            // Menghitung jumlah jawaban benar
+            let jumlahBenar = 0;
+            for (let nomorSoal in kunciJawaban) {
+                if (jawabanSiswa[nomorSoal] === kunciJawaban[nomorSoal]) {
+                    jumlahBenar++;
+                }
+            }
+
+            // Menghitung jumlah jawaban salah (Total 5 soal dikurangi jumlah benar)
+            let jumlahSalah = 5 - jumlahBenar;
+
+            // Menghitung skor akhir (5 soal x 20 poin = maksimal 100)
+            const skorAkhir = jumlahBenar * 20;
+            // Menentukan status kelulusan (KKM = 80)
+            const statusKelulusan = skorAkhir >= 80 ? "LULUS" : "REMEDIAL";
+
+            // Menyusun objek data hasil ujian
+            const dataBaru = {
+                nama: nama,
+                nim: nim,
+                kelas: kelas,
+                jurusan: jurusan,
+                benar: jumlahBenar,
+                salah: jumlahSalah,
+                skor: skorAkhir,
+                status: statusKelulusan
+            };
+
+            // Menyimpan data ke localStorage browser
+            let daftarNilai = JSON.parse(localStorage.getItem("data_elkap_v4")) || [];
+            daftarNilai.push(dataBaru);
+            localStorage.setItem("data_elkap_v4", JSON.stringify(daftarNilai));
+
+            // Menampilkan notifikasi popup hasil singkat
+            alert(`Jawaban berhasil dikirim!\nNama: ${nama}\nSkor: ${skorAkhir} (${statusKelulusan})`);
+
+            // Mengalihkan halaman secara otomatis ke rekap.html untuk melihat hasil di tabel
+            window.location.href = "rekap.html";
+        });
+    </script>
+</body>
+</html>
